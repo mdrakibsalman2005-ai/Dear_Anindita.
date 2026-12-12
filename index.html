@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Lokkhi ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+    color: white;
+    background: linear-gradient(
+        180deg,
+        #241b51 0%,
+        #82436d 35%,
+        #ed8b70 65%,
+        #ffc58a 100%
+    );
+}
+
+.scene {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 18px 130px;
+    overflow: hidden;
+}
+
+.sun {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: #ffdd91;
+    box-shadow: 0 0 80px 30px #ffac77;
+    top: 13%;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: sunset 5s ease-in-out infinite alternate;
+}
+
+@keyframes sunset {
+    from { box-shadow: 0 0 60px 15px #ffac77; }
+    to { box-shadow: 0 0 100px 35px #ffca91; }
+}
+
+.content {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 540px;
+    padding: 38px 25px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,.4);
+    border-radius: 28px;
+    background: rgba(255,255,255,.14);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 15px 50px rgba(30,15,45,.25);
+}
+
+.tag {
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #ffe6ca;
+}
+
+h1 {
+    font-size: clamp(38px, 9vw, 58px);
+    margin: 17px 0;
+    color: #fff3d9;
+    text-shadow: 0 3px 15px rgba(70,20,40,.3);
+}
+
+.subtitle {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #fff8ee;
+}
+
+.divider {
+    width: 65px;
+    height: 3px;
+    background: #ffe0a5;
+    margin: 24px auto;
+    border-radius: 10px;
+}
+
+.message {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.6;
+    margin: 20px 0;
+    color: #fff4e9;
+}
+
+.question {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+button {
+    border: none;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.yes {
+    background: #fff0cb;
+    color: #9a4265;
+}
+
+.no {
+    background: rgba(255,255,255,.2);
+    border: 1px solid white;
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.04);
+}
+
+.result {
+    display: none;
+    margin-top: 25px;
+    padding: 18px;
+    background: rgba(255,255,255,.16);
+    border-radius: 18px;
+    line-height: 1.8;
+    animation: appear .6s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    height: 115px;
+    background: rgba(35,105,145,.45);
+    border-radius: 45% 45% 0 0;
+    animation: wave 9s linear infinite;
+}
+
+.wave.two {
+    height: 85px;
+    bottom: 12px;
+    background: rgba(35,135,160,.35);
+    animation-duration: 13s;
+    animation-direction: reverse;
+}
+
+@keyframes wave {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    animation: float 9s linear infinite;
+    opacity: 0;
+    pointer-events: none;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    15% { opacity: .7; }
+    100% {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+.footer {
+    position: absolute;
+    z-index: 6;
+    bottom: 28px;
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    color: #fff2df;
+    letter-spacing: 1px;
+}
+
+@media(max-width: 480px) {
+    .content { padding: 30px 19px; }
+    .message { font-size: 19px; }
+    .sun { width: 115px; height: 115px; }
+    button { padding: 13px 24px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+
+    <div class="sun"></div>
+
+    <div class="content">
+
+        <div class="tag">A Little Surprise For You</div>
+
+        <h1>My Lokkhi ❤️</h1>
+
+        <p class="subtitle">
+            Some beautiful moments are waiting for us...
+            And I have a little question for you.
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="message">
+            🌊 I don't just want to visit Cox's Bazar; I want to make beautiful memories there with you. Will you take me with you? Please! ❤️🥺
+            <br>
+            Please Please Please! 🥺❤️
+        </div>
+
+        <p class="question">
+            Imagine the beautiful sunset, the sound of
+            the waves, and a wonderful day together. 🌅
+            <br>
+            Let's make a beautiful memory!
+        </p>
+
+        <div class="buttons">
+
+            <button class="yes" onclick="sayYes()">
+                YES! ❤️
+            </button>
+
+            <button class="no" onclick="sayNo()">
+                Not sure yet 😊
+            </button>
+
+        </div>
+
+        <div class="result" id="result"></div>
+
+    </div>
+
+    <div class="wave"></div>
+    <div class="wave two"></div>
+
+    <div class="footer">
+        MADE WITH ❤️ JUST FOR MY LOKKHI
+    </div>
+
+</div>
+
+<script>
+
+// Floating hearts
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = Math.random() > 0.5 ? "❤️" : "💕";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (6 + Math.random() * 6) + "s";
+
+    document.querySelector(".scene").appendChild(heart);
+
+    setTimeout(() => heart.remove(), 12000);
+}
+
+setInterval(createHeart, 650);
+
+// YES button
+function sayYes() {
+    const result = document.getElementById("result");
+
+    result.style.display = "block";
+    result.innerHTML = `
+        🎉 YAYYYY! ❤️🌊
+        <br><br>
+        You just made this little dream
+        even more beautiful!
+        <br><br>
+        Cox's Bazar, here we come! 🌅
+        <br>
+        Thank you, My Lokkhi! 💕
+    `;
+
+    for(let i = 0; i < 15; i++) {
+        setTimeout(createHeart, i * 150);
+    }
+}
+
+// Not sure button
+function sayNo() {
+    const result = document.getElementById("result");
+
+    result.style.display = "block";
+    result.innerHTML = `
+        That's okay, My Lokkhi! 🥰
+        <br><br>
+        No pressure at all.
+        <br>
+        Whenever you feel ready,
+        let's plan a beautiful trip together. ❤️
+    `;
+}
+
+</script>
+
+</body>
+</html>
